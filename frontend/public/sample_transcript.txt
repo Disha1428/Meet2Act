@@ -1,0 +1,3 @@
+Project kickoff meeting
+
+The team decided to start the Meet2Act dashboard prototype this week. The main discussion covered transcript upload, meeting history, and task tracking. Maya will prepare the user interface checklist by 12/15/2026. Arjun will review the privacy checklist before 12/18/2026. The team agreed to demonstrate the working prototype to the project guide next Monday.

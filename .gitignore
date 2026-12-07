@@ -1,0 +1,51 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.tox/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+coverage/
+.coverage
+backend/data/
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+dist/
+dist-ssr/
+
+# Local databases and recordings
+*.sqlite
+*.sqlite3
+*.db
+recordings/
+**/recordings/
+*.tmp
+*.temp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
